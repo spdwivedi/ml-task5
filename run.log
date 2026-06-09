@@ -1,0 +1,41 @@
+2026-06-09 05:42:19 [INFO] Job started.
+2026-06-09 05:42:19 [INFO] Loading config from: config.yaml
+2026-06-09 05:42:19 [INFO] Config loaded + validated. Version: v1, Seed: 42, Window: 5
+2026-06-09 05:42:19 [INFO] Deterministic random seed set to 42
+2026-06-09 05:42:19 [INFO] Loading dataset from: data.csv
+2026-06-09 05:42:19 [INFO] Job completed successfully. Status written to metrics.json
+2026-06-09 05:46:49 [INFO] Job started.
+2026-06-09 05:46:49 [INFO] Loading config from: config.yaml
+2026-06-09 05:46:49 [INFO] Config loaded + validated. Version: v1, Seed: 42, Window: 5
+2026-06-09 05:46:49 [INFO] Deterministic random seed set to 42
+2026-06-09 05:46:49 [INFO] Loading dataset from: data.csv
+2026-06-09 05:46:49 [ERROR] Execution failed: "Critical column missing: Dataset does not contain a 'close' column."
+2026-06-09 05:46:49 [ERROR] Traceback (most recent call last):
+  File "D:\Project_Files\PrimeAI\run.py", line 106, in main
+    raise KeyError("Critical column missing: Dataset does not contain a 'close' column.")
+KeyError: "Critical column missing: Dataset does not contain a 'close' column."
+
+2026-06-09 05:48:11 [INFO] Job started.
+2026-06-09 05:48:11 [INFO] Loading config from: config.yaml
+2026-06-09 05:48:11 [INFO] Config loaded + validated. Version: v1, Seed: 42, Window: 5
+2026-06-09 05:48:11 [INFO] Deterministic random seed set to 42
+2026-06-09 05:48:11 [INFO] Loading dataset from: data.csv
+2026-06-09 05:48:11 [ERROR] Column validation failed. Columns found in file: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-06-09 05:48:11 [ERROR] Execution failed: "Critical column missing: Dataset does not contain a 'close' column. Columns detected by parser: ['timestamp,open,high,low,close,volume_btc,volume_usd']"
+2026-06-09 05:48:11 [ERROR] Traceback (most recent call last):
+  File "D:\Project_Files\PrimeAI\run.py", line 111, in main
+    raise KeyError(
+    ...<2 lines>...
+    )
+KeyError: "Critical column missing: Dataset does not contain a 'close' column. Columns detected by parser: ['timestamp,open,high,low,close,volume_btc,volume_usd']"
+
+2026-06-09 16:19:37 [INFO] Job started.
+2026-06-09 16:19:37 [INFO] Loading config from: config.yaml
+2026-06-09 16:19:37 [INFO] Config loaded + validated. Version: v1, Seed: 42, Window: 5
+2026-06-09 16:19:37 [INFO] Deterministic random seed set to 42
+2026-06-09 16:19:37 [INFO] Loading dataset from: data.csv
+2026-06-09 16:19:37 [INFO] Dataset successfully validated. Rows loaded: 10000
+2026-06-09 16:19:37 [INFO] Calculating rolling mean with window size = 5
+2026-06-09 16:19:37 [INFO] Generating vectorized execution signals (close > rolling_mean)
+2026-06-09 16:19:37 [INFO] Processing complete. Derived Signal Rate: 0.4991
+2026-06-09 16:19:37 [INFO] Job completed successfully. System status saved to metrics.json
